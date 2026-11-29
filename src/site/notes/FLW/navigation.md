@@ -55,6 +55,18 @@ Esto служебный файл для автоматической сборк�
 - [[FLW/glava-48\|Глава 48]]
 - [[FLW/glava-49\|Глава 49]]
 - [[FLW/glava-50\|Глава 50]]
+- [[FLW/glava-51\|Глава 51]]
+- [[FLW/glava-52\|Глава 52]]
+- [[FLW/glava-53\|Глава 53]]
+- [[FLW/glava-54\|glava-54]]
+- [[FLW/glava-55\|Глава 55]]
+- [[FLW/glava-56\|Глава 56]]
+- [[FLW/glava-57\|Глава 57]]
+- [[FLW/glava-58\|Глава 58]]
+- [[FLW/glava-59\|Глава 59]]
+- [[FLW/glava-60\|Глава 60]]
+- [[FLW/glava-61\|Глава 61]]
+
 ### Герои
 - [[FLW/charles-smithson\|Чарльз Смитсон]]
 - [[FLW/ernestina-freeman\|Эрнестина Фримен]]
@@ -65,4 +77,5 @@ Esto служебный файл для автоматической сборк�
 - [[FLW/mary\|Мэри]]
 - [[FLW/dr-grogan\|Доктор Майкл Гроган]]
 - [[FLW/ernest-freeman\|Эрнест Фримен]]
--
+- [[FLW/harry-montague\|Гарри Монтегью]]
+- [[FLW/lalazh\|Лалаж]]
