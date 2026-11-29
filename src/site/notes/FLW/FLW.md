@@ -57,7 +57,7 @@
 - [[FLW/glava-51\|Глава 51]]
 - [[FLW/glava-52\|Глава 52]]
 - [[FLW/glava-53\|Глава 53]]
-- [[FLW/glava-54\|glava-54]]
+- [[FLW/glava-54\|Глава 54]]
 - [[FLW/glava-55\|Глава 55]]
 - [[FLW/glava-56\|Глава 56]]
 - [[FLW/glava-57\|Глава 57]]
