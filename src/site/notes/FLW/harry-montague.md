@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-permalink":"FLW/garri-montieghiu/","permalink":"/FLW/garri-montieghiu/","title":"Гарри Монтегью","dg-note-properties":{"title":"Гарри Монтегью","type":"character"}}
+{"dg-publish":true,"dg-permalink":"FLW/harri-montieghiu/","permalink":"/FLW/harri-montieghiu/","title":"Гарри Монтегью","dg-note-properties":{"title":"Гарри Монтегью","type":"character"}}
 ---
 
 
