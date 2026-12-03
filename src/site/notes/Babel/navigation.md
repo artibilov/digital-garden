@@ -7,8 +7,10 @@ Esto служебный файл для автоматической сборк�
 ### Содержание
 - [[Babel/glava-1\|Глава 1]]
 - [[Babel/glava-2\|Глава 2]] 
+- [[Babel/glava-3\|Глава 3]]
 ### Герои
 - [[Babel/robin-swift\|Робин Свифт]]
 - [[Babel/richard-lovell\|Профессор Ричард Ловелл]]
 - [[Babel/mr-chester\|Мистер Честер ]]
 - [[Babel/mr-felton\|Мистер Фелтон]]
+- [[Babel/ramiz-rafi-mirza\|Рамиз Рафи Мирза]]
