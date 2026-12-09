@@ -8,6 +8,8 @@
 - [[Babel/glava-2\|Глава 2]] 
 - [[Babel/glava-3\|Глава 3]]
 - [[Babel/glava-4\|Глава 4]]
+- [[Babel/glava-5\|Глава 5]]
+- [[Babel/glava-6\|Глава 6]]
 
 **Герои**
 - [[Babel/robin-swift\|Робин Свифт]]
@@ -19,4 +21,7 @@
 - [[Babel/letitia-price\|Летиция Прайс]]
 - [[Babel/anthony-ribben\|Энтони Риббен]]
 - [[Babel/victoire-desgraves\|Виктуар Деграв]]
+- [[Babel/anand-chakravarti\|Профессор Ананд Чакраварти]]
+- [[Babel/jerome-playfair\|Профессор Джером Плейфер]]
+- [[Babel/griffin-lovell\|Гриффин Ловелл]]
 ---
