@@ -10,6 +10,7 @@
 - [[Babel/glava-4\|Глава 4]]
 - [[Babel/glava-5\|Глава 5]]
 - [[Babel/glava-6\|Глава 6]]
+- [[Babel/glava-7\|Глава 7]]
 
 **Герои**
 - [[Babel/robin-swift\|Робин Свифт]]
