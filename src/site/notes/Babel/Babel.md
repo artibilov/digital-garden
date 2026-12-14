@@ -11,6 +11,7 @@
 - [[Babel/glava-5\|Глава 5]]
 - [[Babel/glava-6\|Глава 6]]
 - [[Babel/glava-7\|Глава 7]]
+- [[Babel/glava-8\|Глава 8]]
 
 **Герои**
 - [[Babel/robin-swift\|Робин Свифт]]
@@ -25,4 +26,6 @@
 - [[Babel/anand-chakravarti\|Профессор Ананд Чакраварти]]
 - [[Babel/jerome-playfair\|Профессор Джером Плейфер]]
 - [[Babel/griffin-lovell\|Гриффин Ловелл]]
+- [[Babel/katie-oneill\|Кэти О'Нелл]]
+- [[Babel/elton-pendennis\|Элтон Пенденнис]]
 ---
