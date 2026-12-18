@@ -15,6 +15,7 @@ Esto служебный файл для автоматической сборк�
 - [[Babel/glava-8\|Глава 8]]
 - [[Babel/glava-9\|Глава 9]]
 - [[Babel/glava-10\|Глава 10]]
+- [[Babel/glava-11\|Глава 11]]
 ### Герои
 - [[Babel/robin-swift\|Робин Свифт]]
 - [[Babel/richard-lovell\|Профессор Ричард Ловелл]]
